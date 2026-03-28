@@ -1,0 +1,567 @@
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 20px;
+  max-width: 1440px;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+.box {
+  display: flex;
+  gap: 100px;
+  height: 100px;
+  align-items: center;
+}
+
+.image {
+  width: 170px;
+  height: 45px;
+}
+
+.imagee {
+  width: 45px;
+  height: 45px;
+  border: none;
+  background-color: #fff;
+}
+
+.btn {
+  width: 375px;
+  height: 77px;
+  display: flex;
+  gap: 10px;
+  border: none;
+  background-color: #fc8a06;
+  color: white;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;
+  padding-left: 30px;
+}
+
+.btn:nth-child(2) {
+  background-color: #028643;
+}
+
+.box-two {
+  display: flex;
+  margin-left: -28px;
+  width: 383px;
+}
+
+.divv {
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 130px;
+}
+
+.islom {
+  background: url("/images/Next page.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 45px;
+  background-color: #fc8a06;
+  width: 57px;
+  height: 57px;
+  border: none;
+  border-radius: 50%;
+  margin-left: 260px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  margin-top: 15px;
+}
+
+.btns {
+  position: relative;
+}
+
+.inp {
+  width: 293px;
+  height: 45px;
+  border-radius: 60px;
+  margin-top: 20px;
+}
+
+.blou {
+  background-color: #03081f;
+  color: white;
+  padding: 30px 15px;
+  text-align: center;
+  border-radius: 20px;
+  width: 350px;
+  margin-left: -5px;
+}
+
+.and {
+  color: #fc8a06;
+}
+
+.feast {
+  font-size: 40px;
+  font-weight: 500;
+}
+
+.see {
+  margin-top: -30px;
+}
+
+.food {
+  margin-bottom: -30px;
+}
+
+.btnss {
+  display: flex;
+  align-items: center;
+}
+
+.pizza {
+  margin-left: 20px;
+  width: 200px;
+  height: 30px;
+  border: none;
+  border: 1px solid #03081f;
+  border-radius: 50px;
+  background-color: white;
+  color: #03081f;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.card {
+  width: 140px;
+}
+
+header {
+  position: relative;
+}
+
+.skrin {
+  width: 140px;
+  height: 140px;
+}
+
+.restaran {
+  color: #fc8a06;
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 0px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 35px;
+  text-align: center;
+  justify-content: center;
+}
+
+.cards-two {
+  display: flex;
+}
+
+.card-two {
+  background-color: #03081f;
+  color: white;
+  border-radius: 20px;
+  width: 170px;
+}
+
+.imge {
+  width: 170px;
+}
+
+.cards-tri {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.burgers {
+  margin-left: 20px;
+  color: #fc8a06;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.twoone {
+  margin-left: 20px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.box-tri {
+  background-color: rgba(217, 217, 217, 0.5019607843);
+  width: 375px;
+  margin-left: -20px;
+  padding-left: 10px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.popular {
+  font-size: 20px;
+  font-weight: 700;
+  font-style: bold;
+  color: black;
+}
+
+.onolti {
+  font-size: 20px;
+  font-weight: 700;
+  font-size: bold;
+  color: black;
+}
+
+.card-fight {
+  width: 141px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  font-style: bold;
+  background-color: #fc8a06;
+  color: white;
+  border-radius: 15px;
+  padding-bottom: 5px;
+}
+
+.cards-fight {
+  display: flex;
+  overflow-x: scroll;
+  gap: 40px;
+}
+
+.box-sex {
+  background-image: url(/images/Group\ 8\ \(1\).png);
+  color: white;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 223px;
+  padding-left: 20px;
+  margin-bottom: 50px;
+}
+
+.texts {
+  margin-top: 80px;
+}
+
+.fees {
+  color: #03081f;
+  font-size: 16px;
+  font-weight: 700;
+  font-style: bold;
+  padding: 8px 5px;
+  background-color: white;
+  width: 200px;
+  border-radius: 5px;
+}
+
+.signup {
+  color: #fc8a06;
+  font-size: 18px;
+  font-weight: 600;
+  font-style: medium;
+  margin-bottom: -10px;
+}
+
+.with {
+  font-size: 28px;
+  font-style: bold;
+  font-weight: 700;
+  margin-top: 15px;
+  margin-bottom: -1px;
+}
+
+.btn-seven {
+  color: white;
+  width: 106px;
+  height: 26px;
+  border: none;
+  background-color: #fc8a06;
+  border-radius: 30px;
+  margin-top: 10px;
+}
+
+.boxs-two {
+  margin-top: 60px;
+}
+
+.boxs-tri {
+  color: #03081f;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  font-style: bold;
+}
+
+.work {
+  font-size: 20px;
+  font-weight: 700;
+  font-style: bold;
+  color: #03081f;
+  width: 346px;
+  height: 62px;
+  background-color: #fc8a06;
+  border: none;
+  border-radius: 40px;
+}
+
+.box-eight {
+  width: 340px;
+  background-color: #03081f;
+  border-radius: 20px;
+  text-align: center;
+  padding: 20px 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.card-ten {
+  background-color: #d9d9d9;
+  color: black;
+  padding: 10px 10px;
+  width: 250px;
+  margin-left: 35px;
+  border-radius: 20px;
+  font-size: 20px;
+  font-weight: 500;
+  font-style: medium;
+}
+
+.place {
+  font-size: 21px;
+  font-weight: 600;
+  font-style: medium;
+}
+
+.your {
+  color: white;
+  font-size: 18px;
+  font-weight: 400;
+  width: 250px;
+  margin-left: 40px;
+}
+
+.footer {
+  width: 375px;
+  margin-top: 40px;
+}
+
+.nav-menu {
+  background-color: rgba(236, 236, 236, 0.933);
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 200px;
+  transform: translateY(-900px);
+  transition: 1.5s;
+}
+
+ul {
+  list-style-type: none;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 500;
+  color: black;
+  font-family: sans-serif;
+}
+
+.active {
+  transform: translateY(100px);
+}
+
+.login {
+  color: white;
+  border: none;
+  background-color: #03081f;
+  width: 200px;
+  height: 40px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  margin-left: 70px;
+  gap: 15px;
+  padding: 3px 30px;
+}
+
+.footer-two {
+  display: none;
+}
+
+@media only screen and (min-width: 1440px) {
+  .login {
+    margin-left: 640px;
+  }
+  .box {
+    display: flex;
+    justify-content: space-between;
+  }
+  .box-two {
+    width: 1440px;
+  }
+  .btn {
+    width: 780px;
+    font-size: 30px;
+    font-weight: 700;
+  }
+  .blou {
+    display: flex;
+    width: 1440px;
+    gap: 50px;
+    padding: 0 0;
+    margin-left: -30px;
+  }
+  .df {
+    width: 400px;
+    margin-top: 150px;
+    margin-left: 50px;
+  }
+  .ayol {
+    width: 900px;
+    height: 600px;
+    margin-left: 40px;
+    border-radius: 50px;
+  }
+  .food {
+    font-size: 30px;
+  }
+  .feast {
+    font-size: 33px;
+    font-weight: 700;
+  }
+  .inp {
+    width: 400px;
+    height: 55px;
+  }
+  .islom {
+    width: 70px;
+    height: 70px;
+    margin-left: 330px;
+  }
+  .oferss {
+    font-size: 33px;
+    font-weight: 600;
+  }
+  .btnss {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .pizza {
+    width: 300px;
+    height: 50px;
+    font-size: 24px;
+    font-weight: 500;
+  }
+  .card {
+    width: 400px;
+    height: 300px;
+    font-size: 20px;
+    font-weight: 500;
+  }
+  .skrin {
+    width: 250px;
+    height: 250px;
+  }
+  .restaran {
+    font-size: 25px;
+    font-weight: 600;
+  }
+  .box-tri {
+    margin-top: 90px;
+    width: 1440px;
+  }
+  .card-two {
+    width: 220px;
+  }
+  .cards-tri {
+    display: flex;
+    gap: 20px;
+  }
+  .imge {
+    width: 220px;
+  }
+  .popular {
+    font-size: 30px;
+    font-weight: 700;
+  }
+  .onolti {
+    font-size: 30px;
+    font-weight: 700;
+  }
+  .card-fight {
+    width: 220px;
+    font-size: 20px;
+    font-weight: 600;
+  }
+  .mcdonalds {
+    width: 220px;
+    height: 200px;
+  }
+  .box-sex {
+    height: 400px;
+    background-size: 1440px;
+  }
+  .fees {
+    width: 500px;
+    height: 50px;
+    margin-left: 60px;
+    border-radius: 70px;
+    font-size: 35px;
+    font-weight: 600;
+    padding: 2px 30px;
+    margin-top: 20px;
+  }
+  .texts {
+    margin-left: 60px;
+  }
+  .signup {
+    font-size: 50px;
+  }
+  .with {
+    font-size: 40px;
+  }
+  .btn-seven {
+    width: 350px;
+    height: 60px;
+    margin-top: 20px;
+    font-size: 30px;
+    font-weight: 600;
+  }
+  .boxs-tri {
+    font-size: 50px;
+  }
+  .work {
+    width: 650px;
+    height: 100px;
+    font-size: 40px;
+  }
+  .box-eight {
+    width: 1400px;
+  }
+  .your {
+    width: 300px;
+    font-size: 25px;
+  }
+  .footer {
+    display: none;
+  }
+  .footer-two {
+    display: block;
+    width: 1440px;
+    margin-top: 40px;
+  }
+}/*# sourceMappingURL=main.css.map */
