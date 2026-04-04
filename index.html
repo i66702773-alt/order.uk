@@ -5,53 +5,59 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <link rel="stylesheet" href="./sass/main.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
   </head>
   <body>
-    <header>
-      <div class="container">
-        <div class="box">
-          <img class="image" src="./images/LOGO 1.png" alt="rasm" />
-          <div id="navMenu" class="nav-menu">
-            <ul class="navbar-ul" id="navbar">
-              <li>Home</li>
-              <li>Special Offers</li>
-              <li>Restaurants</li>
-              <li>Track Order</li>
-              <button class="login">
-                <img src="./images/Male User.png" alt="rasm" />Login/Signup
-              </button>
-            </ul>
+    <div class="container">
+      <header>
+        <div class="container">
+          <div class="box">
+            <img class="image" src="./images/LOGO 1.png" alt="rasm" />
+            <div id="navMenu" class="nav-menu">
+              <ul class="navbar-ul" id="navbar">
+                <a class="href" href="#home">Home</a>
+                <a class="href" href="#ofers">Special Offers</a>
+                <a class="href" href="#restaran">Restaurants</a>
+                <a class="href" href="#trackorder">Track Order</a>
+                <button class="login">
+                  <img src="./images/Male User.png" alt="rasm" />
+                  <a class="hreff" href="./New folder/index.html"
+                    >Login/Signup</a
+                  >
+                </button>
+              </ul>
+            </div>
+            <button class="imagee">
+              <img
+                class="imagee"
+                src="./images/Menu (1).png"
+                alt="rasm"
+                id="btn-navbar"
+              />
+            </button>
           </div>
-          <button class="imagee">
-            <img
-              class="imagee"
-              src="./images/Menu (1).png"
-              alt="rasm"
-              id="btn-navbar"
-            />
-          </button>
+          <div class="box-two">
+            <button data-aos="fade-right" class="btn">
+              <img src="./images/Ellipse 9.png" alt="rasm" />
+              <p>Aycan</p>
+            </button>
+            <button data-aos="fade-left" class="btn">
+              <img src="./images/Shopping Basket.png" alt="rasm" />
+              <p>GBP 79.89</p>
+            </button>
+          </div>
+          <div class="divv">
+            <img src="./images/Location.png" alt="rasm" />
+            <p>Lution Street, N4G-00....</p>
+          </div>
         </div>
-        <div class="box-two">
-          <button class="btn">
-            <img src="./images/Ellipse 9.png" alt="rasm" />
-            <p>Aycan</p>
-          </button>
-          <button class="btn">
-            <img src="./images/Shopping Basket.png" alt="rasm" />
-            <p>GBP 79.89</p>
-          </button>
-        </div>
-        <div class="divv">
-          <img src="./images/Location.png" alt="rasm" />
-          <p>Lution Street, N4G-00....</p>
-        </div>
-      </div>
-    </header>
+      </header>
+    </div>
     <main>
       <section>
         <div class="container">
-          <div class="blou">
-            <div class="df">
+          <div id="home" class="blou">
+            <div data-aos="fade-up-right" class="df">
               <p class="food">Order Restaurant food, takeaway and groceries.</p>
               <p class="feast">
                 Feast Your Senses, <span class="and">Fast and Fresh</span>
@@ -62,25 +68,30 @@
                 <button class="islom"></button>
               </div>
             </div>
-            <img class="ayol" src="./images/ayol.png" alt="rasm" />
+            <img
+              data-aos="fade-up-left"
+              class="ayol"
+              src="./images/ayol.png"
+              alt="rasm"
+            />
           </div>
-          <div class="taomlar">
+          <div id="ofers" class="taomlar">
             <div class="btnss">
               <p class="oferss">Up to -40% Discount Offers🎊</p>
               <button class="pizza">Pizza & Fast Food</button>
             </div>
             <div class="cards">
-              <div class="card">
+              <div data-aos="zoom-in" class="card">
                 <img class="skrin" src="./images/image.png" alt="rasm" />
                 <p class="restaran">Restaurant</p>
                 <p>Butterbrot Cafe London</p>
               </div>
-              <div class="card">
-                <img class="skrin" src="./images/image.png" alt="rasm" />
+              <div data-aos="zoom-in" class="card">
+                <img class="skrin" src="./images/taomde.png" alt="rasm" />
                 <p class="restaran">Restaurant</p>
-                <p>Butterbrot Cafe London</p>
+                <p>Grand Cafe</p>
               </div>
-              <div class="card">
+              <div data-aos="zoom-in" class="card">
                 <img class="skrin" src="./images/image.png" alt="rasm" />
                 <p class="restaran">Restaurant</p>
                 <p>Butterbrot Cafe London</p>
@@ -91,36 +102,36 @@
       </section>
       <section>
         <div class="container">
-          <div class="box-tri">
+          <div id="restaran" class="box-tri">
             <p class="popular">Order.Uks Popular Categories</p>
             <div class="cards-tri">
-              <div class="card-two">
+              <div data-aos="zoom-in-right" class="card-two">
                 <img class="imge" src="./images/Rectangle 13.png" alt="rasm" />
                 <p class="burgers">Burgers & Fast food</p>
                 <p class="twoone">21 Restaurants</p>
               </div>
-              <div class="card-two">
-                <img class="imge" src="./images/Rectangle 13.png" alt="rasm" />
+              <div data-aos="zoom-in-right" class="card-two">
+                <img class="imge" src="./images/Rectangle 15.png" alt="rasm" />
                 <p class="burgers">Burgers & Fast food</p>
                 <p class="twoone">21 Restaurants</p>
               </div>
-              <div class="card-two">
-                <img class="imge" src="./images/Rectangle 13.png" alt="rasm" />
+              <div data-aos="zoom-in-right" class="card-two">
+                <img class="imge" src="./images/Rectangle 17.png" alt="rasm" />
                 <p class="burgers">Burgers & Fast food</p>
                 <p class="twoone">21 Restaurants</p>
               </div>
-              <div class="card-two">
-                <img class="imge" src="./images/Rectangle 13.png" alt="rasm" />
+              <div data-aos="zoom-in-left" class="card-two">
+                <img class="imge" src="./images/Rectangle 19.png" alt="rasm" />
                 <p class="burgers">Burgers & Fast food</p>
                 <p class="twoone">21 Restaurants</p>
               </div>
-              <div class="card-two">
-                <img class="imge" src="./images/Rectangle 13.png" alt="rasm" />
+              <div data-aos="zoom-in-left" class="card-two">
+                <img class="imge" src="./images/Rectangle 21.png" alt="rasm" />
                 <p class="burgers">Burgers & Fast food</p>
                 <p class="twoone">21 Restaurants</p>
               </div>
-              <div class="card-two">
-                <img class="imge" src="./images/Rectangle 13.png" alt="rasm" />
+              <div data-aos="zoom-in-left" class="card-two">
+                <img class="imge" src="./images/Rectangle 23.png" alt="rasm" />
                 <p class="burgers">Burgers & Fast food</p>
                 <p class="twoone">21 Restaurants</p>
               </div>
@@ -129,60 +140,89 @@
           <div class="box-for">
             <p class="onolti">Popular Restaurants</p>
             <div class="cards-fight">
-              <div class="card-fight">
+              <a
+                href="https://www.mcdonalds.com/us/en-us.html"
+                data-aos="zoom-out-down"
+                class="card-fight"
+              >
                 <img
                   class="mcdonalds"
                   src="./images/Rectangle 13 (1).png"
                   alt="rasm"
                 />
                 <p>McDonalds London</p>
-              </div>
-              <div class="card-fight">
+              </a>
+              <a
+                href="https://www.papajohns.uz/"
+                data-aos="zoom-out-down"
+                class="card-fight"
+              >
                 <img
                   class="mcdonalds"
-                  src="./images/Rectangle 13 (1).png"
+                  src="./images/Rectangle 13 (2).png"
                   alt="rasm"
                 />
-                <p>McDonalds London</p>
-              </div>
-              <div class="card-fight">
+                <p>Papa Johns</p>
+              </a>
+              <a
+                href="https://kfc.com.uz/"
+                data-aos="zoom-out-down"
+                class="card-fight"
+              >
                 <img
                   class="mcdonalds"
-                  src="./images/Rectangle 13 (1).png"
+                  src="./images/Rectangle 13 (3).png"
                   alt="rasm"
                 />
-                <p>McDonalds London</p>
-              </div>
-              <div class="card-fight">
+                <p>KFC West London</p>
+              </a>
+              <a
+                href="https://texaschicken.com/"
+                data-aos="zoom-out-down"
+                class="card-fight"
+              >
                 <img
-                  class="mcdonalds"
-                  src="./images/Rectangle 13 (1).png"
+                  class="ciken"
+                  src="./images/Rectangle 13 (5).png"
                   alt="rasm"
                 />
-                <p>McDonalds London</p>
-              </div>
-              <div class="card-fight">
+                <p>Texas Chicken</p>
+              </a>
+              <a
+                href="https://burgerking.uz/"
+                data-aos="zoom-out-down"
+                class="card-fight"
+              >
                 <img
-                  class="mcdonalds"
-                  src="./images/Rectangle 13 (1).png"
+                  class="ciken"
+                  src="./images/Rectangle 13 (6).png"
                   alt="rasm"
                 />
-                <p>McDonalds London</p>
-              </div>
-              <div class="card-fight">
+                <p>Burger King</p>
+              </a>
+              <a
+                href="https://play.google.com/store/apps/details?id=ru.dvfx.shaurmaone&hl=uz"
+                data-aos="zoom-out-down"
+                class="card-fight"
+              >
                 <img
-                  class="mcdonalds"
-                  src="./images/Rectangle 13 (1).png"
+                  class="ciken"
+                  src="./images/Rectangle 13 (7).png"
                   alt="rasm"
                 />
-                <p>McDonalds London</p>
-              </div>
+                <p>Shaurma 1</p>
+              </a>
             </div>
           </div>
         </div>
         <div class="container">
           <div class="boxs-two">
-            <div class="box-sex">
+            <div
+              data-aos="fade-down"
+              data-aos-easing="linear"
+              data-aos-duration="500"
+              class="box-sex"
+            >
               <p class="fees">Earn more with lower fees</p>
               <div class="texts">
                 <p class="signup">Signup as a business</p>
@@ -190,11 +230,16 @@
                 <button class="btn-seven">Get Started</button>
               </div>
             </div>
-            <div class="box-sex">
-              <p class="fees">Earn more with lower fees</p>
+            <div
+              data-aos="fade-down"
+              data-aos-easing="linear"
+              data-aos-duration="500"
+              class="box-sex"
+            >
+              <p class="fees">Avail exclusive perks</p>
               <div class="texts">
-                <p class="signup">Signup as a business</p>
-                <p class="with">Partner with us</p>
+                <p class="signup">Signup as a rider</p>
+                <p class="with">Ride with us</p>
                 <button class="btn-seven">Get Started</button>
               </div>
             </div>
@@ -213,7 +258,13 @@
           </div>
         </div>
         <div class="container">
-          <div class="box-eight">
+          <div
+            data-aos="flip-left"
+            data-aos-easing="ease-out-cubic"
+            data-aos-duration="1000"
+            class="box-eight"
+            id="trackorder"
+          >
             <div class="card-ten">
               <p class="place">Place an Order!</p>
               <img src="./images/order-food 2.png" alt="rasm" />
@@ -221,12 +272,12 @@
             </div>
             <div class="card-ten">
               <p class="place">Place an Order!</p>
-              <img src="./images/order-food 2.png" alt="rasm" />
+              <img src="./images/food 1.png" alt="rasm" />
               <p>Place order through our website or Mobile app</p>
             </div>
             <div class="card-ten">
               <p class="place">Place an Order!</p>
-              <img src="./images/order-food 2.png" alt="rasm" />
+              <img src="./images/order 1.png" alt="rasm" />
               <p>Place order through our website or Mobile app</p>
             </div>
             <p class="your">
@@ -239,10 +290,16 @@
         </div>
       </section>
     </main>
-    <footer>
-      <img class="footer" src="./images/islomsila.png" alt="rasm" />
-      <img class="footer-two" src="./images/Group 22.svg" alt="rasm" />
-    </footer>
+    <div class="container">
+      <footer>
+        <img class="footer" src="./images/islomsila.png" alt="rasm" />
+        <img class="footer-two" src="./images/Group 22.svg" alt="rasm" />
+      </footer>
+    </div>
     <script src="./js/main.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
   </body>
 </html>
